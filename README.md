@@ -84,7 +84,7 @@
 
 - 🎓 B.Tech IT student based in Lucknow, India
 - 🌱 Exploring AI/ML, backend development, and web technologies
-- 💼 **Full-Stack Web Development Intern — CodeMore** · September 2026–present
+- 💼 **Full-Stack Web Development Intern — CodeMore** · September 2026 - November 2026
 - 💼 **Front-End Development Intern — Codveda Technologies** · August–September 2026; built a responsive landing page and a counter app
 - 💬 Ask me about web development, APIs, or my projects
 
